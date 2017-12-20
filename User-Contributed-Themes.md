@@ -1,6 +1,6 @@
-<img align="right" width="50%" title="Oceanic Next Theme" src="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg"/>
-
 ## [Oceanic Next](https://github.com/mhartington/oceanic-next)
+
+Contribution from [shoemakerdr](https://github.com/shoemakerdr)
 
 ```vim
 let g:rainbow_levels = [
@@ -14,6 +14,6 @@ let g:rainbow_levels = [
     \{'ctermfg': 137, 'guifg': '#ab7967'}]
 ```
 
-Contribution from [shoemakerdr](https://github.com/shoemakerdr)
+<img title="Oceanic Next Theme" src="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg"/>
 
-<br/>
+<hr/>
