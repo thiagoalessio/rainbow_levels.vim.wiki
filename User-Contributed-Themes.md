@@ -14,6 +14,6 @@ let g:rainbow_levels = [
     \{'ctermfg': 137, 'guifg': '#ab7967'}]
 ```
 
-<img title="Oceanic Next Theme" src="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg"/>
+<a href="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg" target="_blank"><img title="Oceanic Next Theme" src="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg" style="max-width:100%"/></a>
 
 <hr/>
