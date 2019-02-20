@@ -13,7 +13,7 @@ hi! RainbowLevels6 ctermfg=073 guifg=#62b3b2
 hi! RainbowLevels7 ctermfg=137 guifg=#ab7967
 ```
 
-<a href="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg" target="_blank"><img title="Oceanic Next Theme" src="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/oceanic_next_theme.jpeg" style="max-width:100%"/></a>
+<a href="https://raw.githubusercontent.com/thiagoalessio/rainbow_levels.vim/gh-pages/user-contributed-themes/oceanic_next_theme.jpeg" target="_blank"><img title="Oceanic Next Theme" src="https://raw.githubusercontent.com/thiagoalessio/rainbow_levels.vim/gh-pages/user-contributed-themes/oceanic_next_theme.jpeg" style="max-width:100%"/></a>
 
 <hr/>
 
@@ -45,6 +45,6 @@ else
 endif
 ```
 
-<a href="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/gruvbox_theme.png" target="_blank"><img title="gruvbox Theme" src="https://thiagoalessio.ams3.digitaloceanspaces.com/rainbow_levels/user-contributed-themes/gruvbox_theme.png" style="max-width:100%"/></a>
+<a href="https://raw.githubusercontent.com/thiagoalessio/rainbow_levels.vim/gh-pages/user-contributed-themes/gruvbox_theme.png" target="_blank"><img title="gruvbox Theme" src="https://raw.githubusercontent.com/thiagoalessio/rainbow_levels.vim/gh-pages/user-contributed-themes/gruvbox_theme.png" style="max-width:100%"/></a>
 
 <hr/>
